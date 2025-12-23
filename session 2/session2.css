@@ -1,0 +1,34 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+.header{
+    align-items:center;
+    justify-content:space-between;
+    display:flex;
+    background-color:black;
+    color:white;
+}
+.middle{
+   
+    justify-content:space-between;
+    align-items:center;
+
+}
+.download{
+    background-color:rgb(25, 160, 217);
+    
+}
+.left{
+    padding:20px 30px ;
+    gap:6px ;
+
+}
+.middle span{
+    padding: 30px 10px;
+}
+.lobe{
+    padding:20px 20px;
+}
